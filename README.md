@@ -1,2 +1,2 @@
 # Lexforge-Regulatory
-hello
+https://screenshot-exactly-reimagined-15.lovable.app
